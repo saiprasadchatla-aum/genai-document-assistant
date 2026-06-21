@@ -1,0 +1,25 @@
+{
+  "project": "GenAI Document Assistant",
+  "version": "1.0.0",
+  "features": [
+    {
+      "name": "Document Upload",
+      "description": "Support for multiple file formats with validation"
+    },
+    {
+      "name": "RAG Pipeline",
+      "description": "Retrieval-augmented generation for accurate answers"
+    },
+    {
+      "name": "Agentic AI",
+      "description": "Multi-agent reasoning with LlamaIndex"
+    }
+  ],
+  "tech": {
+    "backend": "FastAPI",
+    "frontend": "Streamlit",
+    "llm": "Ollama (llama3.1:8b)",
+    "embeddings": "nomic-embed-text",
+    "vectorDB": "ChromaDB"
+  }
+}

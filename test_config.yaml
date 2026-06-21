@@ -1,0 +1,33 @@
+project: GenAI Document Assistant
+description: AI-powered document question answering system
+
+features:
+  - name: Multi-format support
+    formats:
+      - PDF
+      - TXT
+      - CSV
+      - Excel
+      - JSON
+      - YAML
+  
+  - name: Local AI
+    components:
+      - Ollama LLM
+      - ChromaDB vector store
+      - LlamaIndex agents
+
+tech_stack:
+  backend: FastAPI
+  frontend: Streamlit
+  llm: llama3.1:8b
+  embeddings: nomic-embed-text
+  vector_store: ChromaDB
+  agent_framework: LlamaIndex
+
+deployment:
+  type: Docker
+  services:
+    - FastAPI
+    - Streamlit
+    - Ollama

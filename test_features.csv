@@ -1,0 +1,9 @@
+Feature,Status,Priority,Description
+Document Upload,Complete,High,Upload and validate PDF TXT CSV Excel JSON YAML files
+Text Extraction,Complete,High,Extract raw text from all supported formats
+Text Cleaning,Complete,High,Remove excess whitespace and junk characters
+Chunking,Pending,High,Split text into semantic chunks with overlap
+Vector Store,Pending,High,Store embeddings in ChromaDB
+Retrieval,Pending,High,Semantic search for relevant chunks
+RAG Pipeline,Pending,Critical,Generate answers from retrieved context
+Agent System,Pending,Critical,Multi-agent reasoning with LlamaIndex

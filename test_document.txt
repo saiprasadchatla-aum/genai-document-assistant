@@ -1,0 +1,20 @@
+GenAI Document Assistant - Test Document
+
+This is a sample test document to verify the document upload functionality.
+
+Key Features:
+- AI-powered document question answering
+- Support for multiple file formats (PDF, TXT, CSV, Excel, JSON, YAML)
+- Agentic reasoning with LlamaIndex
+- Local deployment with Ollama
+- Zero API costs
+
+Technical Stack:
+- Backend: FastAPI
+- Frontend: Streamlit
+- LLM: Ollama (llama3.1:8b)
+- Embeddings: nomic-embed-text
+- Vector Store: ChromaDB
+- Agent Framework: LlamaIndex
+
+This document can be used to test the upload and question-answering capabilities of the system.
