@@ -9,7 +9,11 @@ A production-ready **Generative AI + Agentic AI** document question-answering sy
 
 ## 🎯 Overview
 
-The GenAI Document Assistant enables users to upload documents and ask questions about them using state-of-the-art AI technologies. The system combines **Retrieval-Augmented Generation (RAG)** with **multi-step agent reasoning** to provide accurate, grounded answers with full transparency and safety controls.
+**Capstone Project**: Generative AI and ML - AI Agent-Based Knowledge & Decision Support System
+
+The GenAI Document Assistant enables users to upload documents and ask questions about them using state-of-the-art AI technologies. This capstone project demonstrates a complete **Retrieval-Augmented Generation (RAG)** pipeline integrated with **autonomous AI agents** that plan tasks, retrieve information, reason over context, and generate validated responses.
+
+The system showcases a full-fledged **Generative AI and Agentic AI workflow**, combining LLMs, vector databases, and multi-step reasoning to create an enterprise-ready document intelligence platform.
 
 ### Key Features
 
@@ -20,6 +24,33 @@ The GenAI Document Assistant enables users to upload documents and ask questions
 - 📊 **Vector Knowledge Store**: ChromaDB with persistent storage
 - 🎯 **Graceful Degradation**: Works with or without LLM availability
 - 🔒 **Production-Ready**: Comprehensive error handling, logging, and monitoring
+
+---
+
+## ✅ Capstone Project Requirements Coverage
+
+This project fully implements all 10 tasks from the **Generative AI and ML Capstone Project** specification:
+
+| # | Requirement | Implementation | Status |
+|---|-------------|----------------|--------|
+| 1️⃣ | **Set up project foundation** | GitHub-ready structure, virtual environment, modular folder structure (`app/`, `services/`, `api/`, etc.) | ✅ Complete |
+| 2️⃣ | **Design user interaction layer** | FastAPI REST API (`/upload-document`, `/ask-question`, `/ask-agent`) + Streamlit web UI | ✅ Complete |
+| 3️⃣ | **Implement document ingestion** | Multi-format support (PDF, TXT, CSV, Excel, JSON, YAML) with validation and cleaning | ✅ Complete |
+| 4️⃣ | **Prepare data for semantic search** | Chunking service with fixed-size (200 tokens), overlap (30 tokens), and semantic boundaries | ✅ Complete |
+| 5️⃣ | **Build vector-based knowledge store** | ChromaDB integration with Ollama embeddings (nomic-embed-text) and persistent storage | ✅ Complete |
+| 6️⃣ | **Implement intelligent retrieval** | Semantic similarity search with cosine distance, top-N ranking, and keyword fallback | ✅ Complete |
+| 7️⃣ | **Develop RAG pipeline** | Full RAG workflow: Query → Embedding → Vector Search → Context Building → LLM Generation | ✅ Complete |
+| 8️⃣ | **Implement agent-based reasoning** | ReActAgent with 4 roles: **Planner** → **Retriever** → **Reasoner** → **Responder** using LlamaIndex | ✅ Complete |
+| 9️⃣ | **Add reliability and safety controls** | Input validation, error handling, centralized logging, output verification (4D: groundedness, hallucination detection, quality, safety) | ✅ Complete |
+| 🔟 | **Deploy and document solution** | Docker + docker-compose deployment, comprehensive documentation, system architecture diagrams, API docs | ✅ Complete |
+
+### 🏆 Capstone Deliverables
+
+**✅ All Required Components Included:**
+1. **Code**: Complete source code with modular architecture
+2. **Data**: Sample documents (`sample_document.txt`, `sample_questions.txt`)
+3. **Documentation**: Detailed README.md, architecture diagrams, API documentation
+4. **Results**: Demo outputs in `DEMO_RESULTS.md`, sample logs, test examples
 
 ---
 
@@ -446,6 +477,55 @@ pip install -r requirements.txt
 - **ChromaDB**: For vector storage
 - **FastAPI**: For modern async API framework
 - **Streamlit**: For rapid UI development
+
+---
+
+## 📦 Capstone Project Submission
+
+This project is submitted as part of the **Generative AI and ML Capstone Project** requirements.
+
+### Submission Package Includes:
+
+1. ✅ **Complete Source Code**
+   - Modular architecture with clear separation of concerns
+   - Production-ready code with comprehensive error handling
+   - Well-documented functions and services
+
+2. ✅ **Sample Data**
+   - `data/sample_document.txt` - Example document for testing
+   - `data/sample_questions.txt` - Sample questions to demonstrate capabilities
+
+3. ✅ **Comprehensive Documentation**
+   - This README.md with architecture diagrams, setup instructions, and API documentation
+   - `DEMO_RESULTS.md` with sample outputs and test results
+   - `SUBMISSION_CHECKLIST.md` with project completion verification
+
+4. ✅ **Deployment Configuration**
+   - `Dockerfile` and `docker-compose.yml` for containerized deployment
+   - `.gitignore` and `.dockerignore` for clean repository management
+   - Environment setup instructions for multiple platforms
+
+### Project Highlights:
+
+- 🎯 **All 10 Capstone Tasks Completed** (see requirements table above)
+- 🏗️ **Enterprise-Grade Architecture** with microservices design
+- 🤖 **Advanced AI Integration** using LlamaIndex ReActAgent
+- 🛡️ **Comprehensive Safety Controls** with 4-dimensional output verification
+- 📊 **Full RAG Pipeline** with vector embeddings and semantic search
+- 🐳 **Production-Ready Deployment** with Docker support
+- 📝 **Extensive Documentation** including architecture diagrams and API specs
+
+### Development Journey:
+
+The project demonstrates mastery of:
+- **Generative AI**: RAG implementation with LLM integration
+- **Agentic AI**: Multi-step reasoning with ReActAgent (Plan → Retrieve → Reason → Respond)
+- **Vector Databases**: ChromaDB for semantic search
+- **Document Processing**: Multi-format ingestion and intelligent chunking
+- **API Development**: FastAPI with async/await patterns
+- **UI Development**: Streamlit for interactive web interface
+- **DevOps**: Docker containerization and orchestration
+- **Software Engineering**: Clean architecture, error handling, logging, and monitoring
 
 ---
 
